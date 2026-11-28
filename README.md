@@ -1,22 +1,15 @@
 # Bazar Dor
 
-Daily market prices, smarter shopping.
+A responsive Bengali market-price website for shoppers in Bangladesh. Built from a supplied Figma design for Programming Hero Assignment 07.
 
-Bazar Dor is a website for checking daily market prices in Bangladesh. I built this project for Programming Hero Assignment 07 using the given Figma design. It works on mobile, tablet and desktop.
+[Open the live demo](https://bazar-dor-sand-rho.vercel.app)
 
-[Live demo](https://bazar-dor-sand-rho.vercel.app) · [Source code](https://github.com/shanajtech/bazar-dor)
+## What to try
 
-## What You Can Do
-
-
-- Check product prices in Bengali.
-- See which products have higher or lower prices today.
-- Find products by category.
-- Sort products by price.
-- Log in to see prices from different markets.
-- See the lowest, highest and average price of a product.
-- Update your name from your profile.
-
+- Browse prices in Bengali and see which products went up or down.
+- Filter by category and sort by price.
+- View each product’s lowest, highest, and average price.
+- Sign in to compare prices across markets and update your profile.
 
 ## Login and Signup
 
